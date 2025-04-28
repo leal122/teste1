@@ -1,0 +1,5 @@
+
+x = i
+y = i.i
+nome = -
+ativo = ?
